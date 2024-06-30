@@ -1,4 +1,4 @@
-Welcome to the taxfilling wiki!
+[Welcome to the taxfilling wiki](https://taxfiniti.com/short-term-capital-gains-tax-shares-india/)!
 Short Term Capital Gain on Shares (Section 111A of Income Tax Act) – STCG Tax Rate & Calculation
 [Leave a Comment](https://taxfiniti.com/short-term-capital-gains-tax-shares-india/#respond) / [Blogs](https://taxfiniti.com/category/blogs/)
 pexels-photo-7111544-7111544.jpg
